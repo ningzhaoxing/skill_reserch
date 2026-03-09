@@ -1,0 +1,15 @@
+# API Keys & Secrets
+.env
+
+# Generated database (run: python3 data/init_db.py to regenerate)
+data/sales.db
+
+# Runtime artifacts
+tmp/
+output/
+
+# Claude Code local config
+.claude/
+
+# Go binary output
+skill_demo
